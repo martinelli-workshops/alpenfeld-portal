@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.1</version>
+        <version>4.1.2</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
@@ -16,14 +16,15 @@
 
     <properties>
         <java.version>25</java.version>
-        <vaadin.version>25.3.0</vaadin.version>
+        <vaadin.version>25.3.5</vaadin.version>
         <jooq-utilities.version>1.1.4</jooq-utilities.version>
 
         <flyway-maven-plugin.version>13.0.0</flyway-maven-plugin.version>
         <groovy-maven-plugin.version>2.1.1</groovy-maven-plugin.version>
 
-        <playwright.version>1.63.0</playwright.version>
         <mopo.version>0.0.7</mopo.version>
+        <playwright.version>1.65.0</playwright.version>
+        <mopo.version>0.0.6</mopo.version>
         <archunit.version>1.4.1</archunit.version>
         <jacoco.version>0.8.14</jacoco.version>
 
